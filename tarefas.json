@@ -1,0 +1,10 @@
+[
+  {
+    "nome": "Estudar Python",
+    "feita": false
+  },
+  {
+    "nome": "Beber água",
+    "feita": true
+  }
+]
