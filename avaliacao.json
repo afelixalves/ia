@@ -1,0 +1,50 @@
+[
+  {
+    "mensagem": "A encomenda chegou atrasada outra vez.",
+    "esperado": "reclamacao",
+    "obtido": "reclamacao",
+    "certo": true
+  },
+  {
+    "mensagem": "O produto avariou ao fim de dois dias.",
+    "esperado": "reclamacao",
+    "obtido": "reclamacao",
+    "certo": true
+  },
+  {
+    "mensagem": "Obrigado pelo atendimento, foi impecável.",
+    "esperado": "elogio",
+    "obtido": "elogio",
+    "certo": true
+  },
+  {
+    "mensagem": "Parabéns, gostei muito do resultado.",
+    "esperado": "elogio",
+    "obtido": "elogio",
+    "certo": true
+  },
+  {
+    "mensagem": "Vocês fazem entregas ao sábado?",
+    "esperado": "duvida",
+    "obtido": "duvida",
+    "certo": true
+  },
+  {
+    "mensagem": "Como é que isto funciona?",
+    "esperado": "duvida",
+    "obtido": "duvida",
+    "certo": true
+  },
+  {
+    "mensagem": "Quero alterar a morada de entrega.",
+    "esperado": "pedido",
+    "obtido": "pedido",
+    "certo": true
+  },
+  {
+    "mensagem": "Podem enviar-me a fatura?",
+    "esperado": "pedido",
+    "obtido": "pedido",
+    "certo": true
+  }
+]
