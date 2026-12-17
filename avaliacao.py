@@ -2,20 +2,10 @@ import json
 import time
 from dotenv import load_dotenv
 from groq import Groq
+from classificador_llm import classificar
 
 load_dotenv()
 client = Groq()
-
-def classificar(texto):
-    resposta = client.chat.completions.create(
-        model="openai/gpt-oss-120b",
-        messages=[
-            {"role": "system", "content": "Classifica mensagens de clientes. Responde apenas com JSON válido com as chaves categoria, sentimento e resumo. A categoria deve ser uma de: reclamacao, pedido, elogio, duvida. O sentimento deve ser: positivo, neutro ou negativo. O resumo deve ter no máximo 8 palavras, não repetir a mensagem e ser escrito em português europeu."},
-            {"role": "user", "content": texto},
-        ],
-        response_format={"type": "json_object"},
-    )
-    return json.loads(resposta.choices[0].message.content)
 
 casos = [
     {"mensagem": "A encomenda chegou atrasada outra vez.", "esperado": "reclamacao"},
@@ -26,6 +16,14 @@ casos = [
     {"mensagem": "Como é que isto funciona?", "esperado": "duvida"},
     {"mensagem": "Quero alterar a morada de entrega.", "esperado": "pedido"},
     {"mensagem": "Podem enviar-me a fatura?", "esperado": "pedido"},
+    {"mensagem": "Adorei o produto, mas a entrega demorou uma semana.", "esperado": "reclamacao"},
+    {"mensagem": "Podem dizer-me quando volta o stock?", "esperado": "duvida"},
+    {"mensagem": "Preciso da fatura para a contabilidade, por favor.", "esperado": "pedido"},
+    {"mensagem": "Não consigo entrar na minha conta.", "esperado": "reclamacao"},
+    {"mensagem": "Obrigado, mas ainda falta um artigo na caixa.", "esperado": "reclamacao"},
+    {"mensagem": "Têm este modelo em azul?", "esperado": "duvida"},
+    {"mensagem": "Quero cancelar a encomenda 123.", "esperado": "pedido"},
+    {"mensagem": "Finalmente chegou, estava a ver que não!", "esperado": "elogio"},
 ]
 
 acertos = 0
