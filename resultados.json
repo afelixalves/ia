@@ -1,0 +1,32 @@
+[
+  {
+    "categoria": "reclamacao",
+    "sentimento": "negativo",
+    "resumo": "Encomenda atrasada novamente",
+    "mensagem": "A encomenda chegou atrasada outra vez."
+  },
+  {
+    "categoria": "elogio",
+    "sentimento": "positivo",
+    "resumo": "Atendimento impecável, agradecimento",
+    "mensagem": "Obrigado pelo atendimento, foi impecável."
+  },
+  {
+    "categoria": "duvida",
+    "sentimento": "neutro",
+    "resumo": "Consulta sobre entrega aos sábados",
+    "mensagem": "Vocês fazem entregas ao sábado?"
+  },
+  {
+    "categoria": "pedido",
+    "sentimento": "neutro",
+    "resumo": "Solicita alteração de endereço de entrega",
+    "mensagem": "Quero alterar a morada de entrega."
+  },
+  {
+    "categoria": "reclamacao",
+    "sentimento": "negativo",
+    "resumo": "Produto quebrou após dois dias",
+    "mensagem": "O produto avariou ao fim de dois dias."
+  }
+]
