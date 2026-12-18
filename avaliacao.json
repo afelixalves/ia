@@ -46,5 +46,53 @@
     "esperado": "pedido",
     "obtido": "pedido",
     "certo": true
+  },
+  {
+    "mensagem": "Adorei o produto, mas a entrega demorou uma semana.",
+    "esperado": "reclamacao",
+    "obtido": "reclamacao",
+    "certo": true
+  },
+  {
+    "mensagem": "Podem dizer-me quando volta o stock?",
+    "esperado": "duvida",
+    "obtido": "duvida",
+    "certo": true
+  },
+  {
+    "mensagem": "Preciso da fatura para a contabilidade, por favor.",
+    "esperado": "pedido",
+    "obtido": "pedido",
+    "certo": true
+  },
+  {
+    "mensagem": "Não consigo entrar na minha conta.",
+    "esperado": "reclamacao",
+    "obtido": "reclamacao",
+    "certo": true
+  },
+  {
+    "mensagem": "Obrigado, mas ainda falta um artigo na caixa.",
+    "esperado": "reclamacao",
+    "obtido": "reclamacao",
+    "certo": true
+  },
+  {
+    "mensagem": "Têm este modelo em azul?",
+    "esperado": "duvida",
+    "obtido": "duvida",
+    "certo": true
+  },
+  {
+    "mensagem": "Quero cancelar a encomenda 123.",
+    "esperado": "pedido",
+    "obtido": "pedido",
+    "certo": true
+  },
+  {
+    "mensagem": "Finalmente chegou, estava a ver que não!",
+    "esperado": "elogio",
+    "obtido": "elogio",
+    "certo": true
   }
 ]
